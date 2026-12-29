@@ -1007,7 +1007,7 @@
         return 'Toate dispozitivele Timbriq au 2 ani garanție cu înlocuire rapidă prin echipa noastră de suport tehnic dedicat.';
       }
       if (t.indexOf('livr') !== -1 || t.indexOf('pret') !== -1 || t.indexOf('preț') !== -1 || t.indexOf('magazin') !== -1) {
-        return 'Online pe timbriq-demo.example livrarea este gratuită ($218.46 / $152.30). În magazinele fizice partenere prețurile sunt $284.00 / $198.00 și includ demo live.';
+        return 'Online pe alexandruonel79.github.io/Timbriq livrarea este gratuită ($218.46 / $152.30). În magazinele fizice partenere prețurile sunt $284.00 / $198.00 și includ demo live.';
       }
       if (t.indexOf('config') !== -1 || t.indexOf('instal') !== -1 || t.indexOf('5 min') !== -1) {
         return 'Configurarea durează 5 minute: Dezabalează → Conectează → Calibrează vocea → Prima comandă. Găsești și ghidurile interactive cu comenzi rapide mai sus!';
