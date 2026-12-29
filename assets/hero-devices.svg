@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" width="600" height="440" role="img" aria-label="Dispozitivele vocale Timbriq 2_VOXPRO și 2_VOXAIR">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="bodyDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="55%" stop-color="#0F294A"/>
+      <stop offset="100%" stop-color="#091A30"/>
+    </linearGradient>
+    <linearGradient id="bodyLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <linearGradient id="ringSky" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="waveLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#0EA5E9" stop-opacity="0.7"/>
+      <stop offset="70%" stop-color="#0EA5E9" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0F294A" flood-opacity="0.16"/>
+    </filter>
+    <filter id="airShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0F294A" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <!-- Subtle backdrop frame -->
+  <rect x="12" y="12" width="576" height="416" rx="28" fill="url(#bgGrad)" stroke="#E2E8F0" stroke-width="1.5"/>
+
+  <!-- Subtle concentric acoustic arcs -->
+  <circle cx="242" cy="218" r="145" fill="none" stroke="#0EA5E9" stroke-opacity="0.12" stroke-width="1.5" stroke-dasharray="4 8"/>
+  <circle cx="242" cy="218" r="185" fill="none" stroke="#0F294A" stroke-opacity="0.06" stroke-width="1"/>
+  <circle cx="448" cy="246" r="98" fill="none" stroke="#0EA5E9" stroke-opacity="0.15" stroke-width="1.5" stroke-dasharray="3 7"/>
+
+  <!-- Ecosystem connecting soundwave between 2_VOXPRO and 2_VOXAIR -->
+  <path d="M 316 204 Q 350 165, 384 204 T 420 204" fill="none" stroke="url(#waveLine)" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M 316 218 Q 350 248, 384 218 T 420 218" fill="none" stroke="#0EA5E9" stroke-opacity="0.32" stroke-width="1.75" stroke-linecap="round" stroke-dasharray="4 5"/>
+
+  <!-- Floor shadow ellipses -->
+  <ellipse cx="222" cy="364" rx="108" ry="16" fill="#0F294A" fill-opacity="0.10"/>
+  <ellipse cx="442" cy="356" rx="74" ry="12" fill="#0F294A" fill-opacity="0.09"/>
+
+  <!-- DEVICE 1: 2_VOXPRO (Desktop Voice Device) -->
+  <g transform="translate(128, 86)" filter="url(#softShadow)">
+    <!-- Main cylindrical body -->
+    <rect x="0" y="28" width="188" height="236" rx="34" fill="url(#bodyDark)"/>
+    <!-- Top chamfer surface -->
+    <ellipse cx="94" cy="40" rx="88" ry="22" fill="#23456E" stroke="#335C8C" stroke-width="1"/>
+    <!-- Luminous sky-blue voice ring -->
+    <ellipse cx="94" cy="40" rx="68" ry="14" fill="none" stroke="url(#ringSky)" stroke-width="3.5"/>
+    <ellipse cx="94" cy="40" rx="52" ry="9" fill="#0F294A" stroke="#0EA5E9" stroke-opacity="0.35" stroke-width="1"/>
+    <!-- Center touch control & mic array dots -->
+    <circle cx="94" cy="40" r="3" fill="#38BDF8"/>
+    <circle cx="62" cy="40" r="2" fill="#94A3B8"/>
+    <circle cx="126" cy="40" r="2" fill="#94A3B8"/>
+    <circle cx="78" cy="33" r="1.5" fill="#94A3B8"/>
+    <circle cx="110" cy="33" r="1.5" fill="#94A3B8"/>
+    <circle cx="78" cy="47" r="1.5" fill="#94A3B8"/>
+    <circle cx="110" cy="47" r="1.5" fill="#94A3B8"/>
+
+    <!-- Side metallic specular highlight -->
+    <rect x="16" y="66" width="14" height="172" rx="7" fill="#FFFFFF" fill-opacity="0.06"/>
+
+    <!-- Minimalist acoustic grille rows -->
+    <g fill="#38BDF8" fill-opacity="0.18">
+      <rect x="34" y="96" width="120" height="4" rx="2"/>
+      <rect x="34" y="108" width="120" height="4" rx="2"/>
+      <rect x="34" y="120" width="120" height="4" rx="2"/>
+      <rect x="34" y="132" width="120" height="4" rx="2"/>
+      <rect x="34" y="144" width="120" height="4" rx="2"/>
+      <rect x="34" y="156" width="120" height="4" rx="2"/>
+      <rect x="34" y="168" width="120" height="4" rx="2"/>
+    </g>
+
+    <!-- Front subtle soundwave visualizer bars -->
+    <g transform="translate(64, 194)">
+      <rect x="0" y="12" width="5" height="16" rx="2.5" fill="#0EA5E9" fill-opacity="0.65"/>
+      <rect x="11" y="6" width="5" height="28" rx="2.5" fill="#38BDF8"/>
+      <rect x="22" y="0" width="5" height="40" rx="2.5" fill="#FFFFFF"/>
+      <rect x="33" y="8" width="5" height="24" rx="2.5" fill="#38BDF8"/>
+      <rect x="44" y="3" width="5" height="34" rx="2.5" fill="#0EA5E9"/>
+      <rect x="55" y="13" width="5" height="14" rx="2.5" fill="#0EA5E9" fill-opacity="0.65"/>
+    </g>
+
+    <!-- Status LED indicators -->
+    <circle cx="82" cy="248" r="2.5" fill="#38BDF8"/>
+    <circle cx="94" cy="248" r="2.5" fill="#FFFFFF" fill-opacity="0.45"/>
+    <circle cx="106" cy="248" r="2.5" fill="#FFFFFF" fill-opacity="0.45"/>
+
+    <!-- Minimal base collar -->
+    <path d="M 14 252 Q 94 274, 174 252 L 174 260 Q 94 282, 14 260 Z" fill="#071324"/>
+  </g>
+
+  <!-- Floating label tag for 2_VOXPRO -->
+  <g transform="translate(66, 362)">
+    <rect x="0" y="0" width="150" height="40" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="16" cy="20" r="5" fill="#0F294A"/>
+    <text x="29" y="19" font-family="Montserrat, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F294A">2_VOXPRO</text>
+    <text x="29" y="32" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">Recunoaștere vocală</text>
+  </g>
+
+  <!-- DEVICE 2: 2_VOXAIR (Compact Vocal Communicator) -->
+  <g transform="translate(376, 178)" filter="url(#airShadow)">
+    <!-- Soft outer shell -->
+    <rect x="0" y="0" width="132" height="170" rx="30" fill="url(#bodyLight)" stroke="#CBD5E1" stroke-width="1.5"/>
+    <!-- Inner glass display panel -->
+    <rect x="16" y="18" width="100" height="84" rx="18" fill="#0F294A"/>
+    <!-- Display waveform -->
+    <g transform="translate(34, 42)">
+      <rect x="0" y="12" width="4.5" height="14" rx="2.25" fill="#0EA5E9" fill-opacity="0.6"/>
+      <rect x="10" y="6" width="4.5" height="26" rx="2.25" fill="#38BDF8"/>
+      <rect x="20" y="2" width="4.5" height="34" rx="2.25" fill="#FFFFFF"/>
+      <rect x="30" y="9" width="4.5" height="20" rx="2.25" fill="#0EA5E9"/>
+      <rect x="40" y="4" width="4.5" height="30" rx="2.25" fill="#38BDF8"/>
+      <rect x="50" y="11" width="4.5" height="16" rx="2.25" fill="#0EA5E9" fill-opacity="0.6"/>
+      <rect x="60" y="15" width="4.5" height="8" rx="2.25" fill="#FFFFFF" fill-opacity="0.7"/>
+    </g>
+    <!-- 5 Task shortcut indicators -->
+    <g transform="translate(26, 118)">
+      <rect x="0" y="0" width="22" height="16" rx="6" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+      <rect x="29" y="0" width="22" height="16" rx="6" fill="#0EA5E9"/>
+      <rect x="58" y="0" width="22" height="16" rx="6" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+      <rect x="14" y="24" width="22" height="16" rx="6" fill="#0F294A"/>
+      <rect x="44" y="24" width="22" height="16" rx="6" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+    </g>
+    <!-- Subtle dock indicator -->
+    <rect x="48" y="160" width="36" height="3" rx="1.5" fill="#94A3B8"/>
+  </g>
+
+  <!-- Floating label tag for 2_VOXAIR -->
+  <g transform="translate(382, 362)">
+    <rect x="0" y="0" width="150" height="40" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <circle cx="16" cy="20" r="5" fill="#0EA5E9"/>
+    <text x="29" y="19" font-family="Montserrat, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F294A">2_VOXAIR</text>
+    <text x="29" y="32" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">Comunicator vocal</text>
+  </g>
+
+  <!-- Small minimal acoustic badge top-right -->
+  <g transform="translate(416, 48)">
+    <rect x="0" y="0" width="136" height="46" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="12" y="12" width="22" height="22" rx="6" fill="#E0F2FE"/>
+    <path d="M 18 23 L 21.5 26.5 L 28.5 19.5" fill="none" stroke="#0EA5E9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="42" y="22" font-family="Montserrat, Arial, sans-serif" font-size="11" font-weight="700" fill="#0F294A">Cel mai ușor</text>
+    <text x="42" y="35" font-family="Inter, Arial, sans-serif" font-size="9.5" fill="#64748B">de învățat</text>
+  </g>
+</svg>

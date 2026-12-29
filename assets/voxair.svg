@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" width="360" height="280" role="img" aria-label="Dispozitivul 2_VOXAIR Digital Vocal Communicator">
+  <defs>
+    <linearGradient id="vaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="vaShell" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+    <filter id="vaShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#0F294A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect x="0" y="0" width="360" height="280" rx="20" fill="url(#vaBg)"/>
+  <circle cx="180" cy="138" r="102" fill="none" stroke="#0EA5E9" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="3 7"/>
+  <ellipse cx="180" cy="236" rx="78" ry="11" fill="#0F294A" fill-opacity="0.10"/>
+
+  <!-- Subtle floating voice waves around device -->
+  <path d="M 72 110 Q 86 96, 100 110" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+  <path d="M 62 124 Q 82 104, 102 124" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-opacity="0.25"/>
+  <path d="M 260 110 Q 274 96, 288 110" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-opacity="0.45"/>
+  <path d="M 258 124 Q 278 104, 298 124" fill="none" stroke="#0EA5E9" stroke-width="2" stroke-linecap="round" stroke-opacity="0.25"/>
+
+  <g transform="translate(110, 42)" filter="url(#vaShadow)">
+    <rect x="0" y="0" width="140" height="184" rx="30" fill="url(#vaShell)" stroke="#CBD5E1" stroke-width="1.5"/>
+    <!-- Dark glass display -->
+    <rect x="16" y="18" width="108" height="90" rx="18" fill="#0F294A"/>
+    <!-- Subtle status dot -->
+    <circle cx="108" cy="32" r="3" fill="#38BDF8"/>
+    <!-- Display waveform -->
+    <g transform="translate(32, 46)">
+      <rect x="0" y="14" width="5" height="14" rx="2.5" fill="#0EA5E9" fill-opacity="0.65"/>
+      <rect x="11" y="7" width="5" height="28" rx="2.5" fill="#38BDF8"/>
+      <rect x="22" y="1" width="5" height="40" rx="2.5" fill="#FFFFFF"/>
+      <rect x="33" y="10" width="5" height="22" rx="2.5" fill="#0EA5E9"/>
+      <rect x="44" y="4" width="5" height="34" rx="2.5" fill="#38BDF8"/>
+      <rect x="55" y="12" width="5" height="18" rx="2.5" fill="#0EA5E9" fill-opacity="0.7"/>
+      <rect x="66" y="16" width="5" height="10" rx="2.5" fill="#FFFFFF" fill-opacity="0.7"/>
+    </g>
+    <!-- 5 customizable task buttons -->
+    <g transform="translate(24, 126)">
+      <rect x="0" y="0" width="26" height="18" rx="6" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+      <rect x="33" y="0" width="26" height="18" rx="6" fill="#0EA5E9"/>
+      <rect x="66" y="0" width="26" height="18" rx="6" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+      <rect x="16" y="25" width="26" height="18" rx="6" fill="#0F294A"/>
+      <rect x="50" y="25" width="26" height="18" rx="6" fill="#E0F2FE" stroke="#7DD3FC" stroke-width="1"/>
+    </g>
+    <!-- Bottom charging dock groove -->
+    <rect x="50" y="174" width="40" height="3" rx="1.5" fill="#94A3B8"/>
+  </g>
+</svg>
